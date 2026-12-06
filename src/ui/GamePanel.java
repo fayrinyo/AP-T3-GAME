@@ -517,7 +517,6 @@ public class GamePanel extends JPanel implements Runnable {
         stageTransitionTimer = stageTransitionDuration;
         leftPressed = false;
         rightPressed = false;
-
         patrolSystem.resetCycleKeepingScore();
 
         stagePassHeadline = passedStageNum + "단계를 통과하였습니다!";
